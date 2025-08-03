@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editor Markdown Simple</title>
+    <style>
+        textarea,
+        #preview {
+            width: 100%;
+            height: 200px;
+            margin: 10px 0;
+        }
+
+        .highlight {
+            background: #f0f0f0;
+            color: #c7254e;
+            padding: 10px;
+            font-family: monospace;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Editor Markdown</h2>
+
+    <textarea id="editor" placeholder="Escribe aquí..."></textarea>
+    <br>
+    <button onclick="formatoNegrita()">Negrita</button>
+    <button onclick="formatoCursiva()">Cursiva</button>
+    <button onclick="generarVistaPrevia()">Vista Previa</button>
+
+    <div id="preview"></div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
